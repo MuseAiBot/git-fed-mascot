@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the GIT-FED mascot site, please cite it as below."
+title: "GIT-FED Mascot"
+version: "0.1.0"
+date-released: "2026-12-12"
+authors:
+  - name: "Git-FED"
+repository-code: "https://github.com/Git-FED/git-fed-mascot"
+url: "https://git-fed.github.io/git-fed-mascot/"
+license: "MIT"
+abstract: "Every GIT-FED mascot image from Google Drive, organized into seven sets in one hard coded HTML website with no backend."
+keywords:
+  - mascot
+  - fedpromptly
+  - git-fed
+  - transparent-png
+  - character-design
